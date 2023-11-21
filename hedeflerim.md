@@ -1,0 +1,2 @@
+MAİMAİTİMİNG AYİXİE-030121108
+Ben bilgisayar mühendisliği öğrencisiyi, bilgisayar mühendisliği yazılım mühendisliğne kıyasla daha kapsamlı olduğu için benim için iş yapma alanı daha geniş ve neredeyse her alana dahil olabilecek bir meslek, ve aynı zamanda bilgisayar oyunlarına mesaklı olduğumdan dolayı ilerde kendi oyunumu tasarlama hedefim de var.
